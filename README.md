@@ -1,0 +1,1 @@
+# fujifilm-xp130-re
